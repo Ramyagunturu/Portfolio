@@ -6,7 +6,7 @@ export const personalData = {
   email: "ramyagunturu0709@gmail.com",
   phone: "+91 6304778536",
   location: "Hyderabad, India",
-  status: "Full-Time Front-End Developer at GTET • Open to New Opportunities",
+  status: "Associate Software Engineer at GTET",
   bio: "B.Tech CSE (Data Science) graduate working full-time as a Front-End Developer at GTET since June 17, 2026, following a 6-month Front-End Intern role building responsive React.js and Next.js applications.",
   roles: [
     "Associate Software Engineer",
