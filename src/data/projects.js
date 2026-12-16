@@ -82,7 +82,7 @@ export const projectsList = [
   {
     id: 'narayana-schools-website',
     title: 'Narayana Schools – Official Web Platform',
-    subtitle: 'Responsive Front-End Engineering, Student Inquiry Workflows & Modular React/Next.js UI',
+    subtitle: 'Responsive Front-End Engineering, Student Enquiry Workflows & Modular React/Next.js UI',
     category: 'Enterprise Front-End',
     type: 'Workplace Project',
     filterType: 'workplace',
@@ -92,11 +92,11 @@ export const projectsList = [
     isFlagship: true,
     image: '/images/workplace.jpg',
     tags: ['React.js', 'Next.js', 'JavaScript (ES6+)', 'HTML5 & CSS3', 'REST APIs', 'Responsive UI'],
-    description: 'Developed and maintained responsive front-end pages and modular UI components for the Narayana Schools web platform, integrating validated student admission and inquiry forms with REST APIs across desktop and mobile.',
-    fullDetails: 'Worked for 6 months as a Front-End Developer on the Narayana Schools web platform, building and refining high-traffic student and parent-facing pages. Implemented reusable React.js and Next.js UI components, integrated admission and contact inquiry workflows with backend REST APIs and client-side validation, and ensured consistent cross-browser responsiveness across mobile, tablet, and desktop screens.',
+    description: 'Developed and maintained responsive front-end pages and modular UI components for the Narayana Schools web platform, integrating validated student admission and enquiry forms with REST APIs across desktop and mobile.',
+    fullDetails: 'Worked as an Associate Software Engineer on the Narayana Schools web platform, building and refining high-traffic student and parent-facing pages. Implemented reusable React.js and Next.js UI components, integrated admission and contact enquiry workflows with backend REST APIs and client-side validation, and ensured consistent cross-browser responsiveness across mobile, tablet, and desktop screens.',
     keyFeatures: [
       'Responsive Multi-Device Pages: Mobile-first layouts across smartphones, tablets, and desktops',
-      'Admission & Inquiry Forms: Client-side validation with REST API integration and instant feedback',
+      'Admission & Enquiry Forms: Client-side validation with REST API integration and instant feedback',
       'Modular React Components: Reusable UI blocks ensuring visual consistency across sections',
       'Performance & Cross-Browser QA: Clean ES6+ logic and layout stability across browsers'
     ],
@@ -106,8 +106,8 @@ export const projectsList = [
         details: 'Structured school landing sections, informational blocks, and interactive UI elements into modular React.js / Next.js components.'
       },
       {
-        step: 'Admission Inquiry & Validation Layer',
-        details: 'Connected parent and student inquiry forms to backend REST APIs with field-level regex validation and clear async error/success states.'
+        step: 'Admission Enquiry & Validation Layer',
+        details: 'Connected parent and student enquiry forms to backend REST APIs with field-level regex validation and clear async error/success states.'
       },
       {
         step: 'Responsive Grid & Viewport Tuning',
@@ -133,17 +133,17 @@ export const projectsList = [
     type: 'Workplace Project',
     filterType: 'workplace',
     company: 'Narayana Group / GTET',
-    status: 'In Staging',
+    status: 'Production',
     isInternal: true,
     isFlagship: true,
     image: '/images/workplace.jpg',
     tags: ['React.js', 'Next.js', 'JavaScript (ES6+)', 'REST APIs', 'PHP Modernization'],
-    description: 'Re-architected 4 mission-critical educational platforms from legacy PHP monoliths into responsive React.js single-page applications. Integrated dynamic REST APIs for real-time contact and student inquiry forms with client-side validation.',
-    fullDetails: 'Led the front-end modernization of multiple prominent educational web platforms belonging to the Narayana Educational Group. Transitioned legacy monolithic PHP server-rendered pages into modular, component-driven React.js applications. For Aarambh and Guru Narayana Group, implemented dynamic contact and inquiry forms integrated directly with backend REST APIs, complete with client-side validation, error handling, and asynchronous feedback. Converted NSAT Score and Reward systems into responsive, fast-loading React interfaces.',
+    description: 'Re-architected 4 mission-critical educational platforms from legacy PHP monoliths into responsive React.js single-page applications. Integrated dynamic REST APIs for real-time contact and student enquiry forms with client-side validation.',
+    fullDetails: 'Led the front-end modernization of multiple prominent educational web platforms belonging to the Narayana Educational Group. Transitioned legacy monolithic PHP server-rendered pages into modular, component-driven React.js applications. For Aarambh and Guru Narayana Group, implemented dynamic contact and enquiry forms integrated directly with backend REST APIs, complete with client-side validation, error handling, and asynchronous feedback. Converted NSAT Score and Reward systems into responsive, fast-loading React interfaces.',
     portalsList: [
       {
         name: 'Aarambh Website',
-        role: 'Modernized from PHP to React. Developed interactive student inquiry forms connected directly to backend REST APIs with input validation and instant state feedback.'
+        role: 'Modernized from PHP to React. Developed interactive student enquiry forms connected directly to backend REST APIs with input validation and instant state feedback.'
       },
       {
         name: 'NSAT Guru & Guru Narayana Group',
@@ -160,7 +160,7 @@ export const projectsList = [
     ],
     keyFeatures: [
       'Deconstructed monolithic PHP templates into reusable React component architecture',
-      'Engineered REST API-powered contact and inquiry forms with async error handling',
+      'Engineered REST API-powered contact and enquiry forms with async error handling',
       'Eliminated full-page reloads, significantly improving responsiveness and user retention',
       'Unified design tokens ensuring visual consistency across all 4 platforms'
     ],
@@ -205,7 +205,7 @@ export const projectsList = [
     type: 'Workplace Project',
     filterType: 'workplace',
     company: 'Narayana Coaching Centers / GTET',
-    status: 'In Staging',
+    status: 'Production',
     isInternal: true,
     image: '/images/coffeehouse2.jpg',
     tags: ['React.js', 'Next.js', 'Responsive UI', 'CSS Grid/Flexbox', 'Performance'],
@@ -245,19 +245,19 @@ export const projectsList = [
   {
     id: 'shikshayatan-lead-nurture',
     title: 'Shikshayatan – Lead Nurture Module',
-    subtitle: 'Prospective Student Lead Capture & Inquiry Workflow',
+    subtitle: 'Prospective Student Lead Capture & Enquiry Workflow',
     category: 'Front-End Module',
     type: 'Workplace Project',
     filterType: 'workplace',
     company: 'Shikshayatan / GTET',
-    status: 'Internal Module',
+    status: 'Production',
     isInternal: true,
     image: '/images/project.jpg',
     tags: ['React.js', 'Form Validation', 'State Management', 'Component Design'],
-    description: 'Implemented the dedicated "Lead Nurture" module for Shikshayatan, building validated student inquiry forms and tracking workflows to streamline lead intake for admissions counselors.',
-    fullDetails: 'Developed and integrated the "Lead Nurture" front-end module for the Shikshayatan educational platform. Focused specifically on building responsive intake forms and validation logic to capture student inquiries and nurture leads effectively for the admissions team.',
+    description: 'Implemented the dedicated "Lead Nurture" module for Shikshayatan, building validated student enquiry forms and tracking workflows to streamline lead intake for admissions counselors.',
+    fullDetails: 'Developed and integrated the "Lead Nurture" front-end module for the Shikshayatan educational platform. Focused specifically on building responsive intake forms and validation logic to capture student enquiries and nurture leads effectively for the admissions team.',
     keyFeatures: [
-      'Implemented the dedicated Lead Nurture student inquiry forms',
+      'Implemented the dedicated Lead Nurture student enquiry forms',
       'Built client-side input validation and error feedback for student lead data',
       'Streamlined user input flow to ensure complete lead submissions',
       'Created clean, responsive UI components integrated into the Shikshayatan website'
@@ -265,7 +265,7 @@ export const projectsList = [
     architecture: [
       {
         step: 'Intake Form Structure',
-        details: 'Modular form components designed for high-conversion student inquiry capture.'
+        details: 'Modular form components designed for high-conversion student enquiry capture.'
       },
       {
         step: 'Validation Schema',
@@ -279,7 +279,7 @@ export const projectsList = [
     engineeringDecisions: [
       {
         title: 'Friction Reduction in Lead Intake',
-        desc: 'Dividing large inquiry forms into guided progressive steps reduced form abandonment and improved user completion rates.'
+        desc: 'Dividing large enquiry forms into guided progressive steps reduced form abandonment and improved user completion rates.'
       },
       {
         title: 'Data Integrity Guards',

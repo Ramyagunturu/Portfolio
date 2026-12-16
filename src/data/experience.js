@@ -1,13 +1,13 @@
 export const experienceData = [
   {
     id: "narayana-frontend-developer",
-    role: "Front-End Developer",
+    role: "Associate Software Engineer",
     company: "GTET",
     period: "June 17, 2026 – Present",
     location: "Hyderabad, India",
     badge: "Current Role",
     description:
-      "Working full-time at GTET on production Narayana Schools and educational group web platforms, modernizing legacy PHP portals into fast, responsive React.js and Next.js applications with REST API integrations.",
+      "Working as an Associate Software Engineer at GTET on production Narayana Schools and educational group web platforms, modernizing legacy PHP portals into fast, responsive React.js and Next.js applications with REST API integrations.",
     technologies: [
       "React.js",
       "Next.js",
@@ -19,15 +19,15 @@ export const experienceData = [
     bullets: [
       {
         title: "Narayana Schools Official Website",
-        desc: "Developed and enhanced responsive parent- and student-facing web pages using React.js, Next.js, HTML5, and CSS3, integrating validated admission inquiry forms with backend REST APIs.",
+        desc: "Developed and enhanced responsive parent- and student-facing web pages using React.js, Next.js, HTML5, and CSS3, integrating validated admission enquiry forms with backend REST APIs.",
       },
       {
         title: "Narayana Group PHP to React Migration",
         desc: "Transitioned 4 production educational portals (Aarambh, NSAT Guru & Guru Narayana Group, NSAT Score Portal, and Reward Narayana Group) from legacy PHP templates into modular React.js SPAs.",
       },
       {
-        title: "REST API Inquiry & Validation Workflows",
-        desc: "Engineered dynamic student contact and inquiry forms integrated with backend REST APIs, complete with regex client-side validation, error mapping, and asynchronous submission states.",
+        title: "REST API Enquiry & Validation Workflows",
+        desc: "Engineered dynamic student contact and enquiry forms integrated with backend REST APIs, complete with regex client-side validation, error mapping, and asynchronous submission states.",
       },
       {
         title: "Narayana Coaching Live Class Platform",
@@ -35,7 +35,7 @@ export const experienceData = [
       },
       {
         title: "Shikshayatan Lead Nurture Module",
-        desc: "Implemented validated prospective student lead-capture forms and progressive intake workflows to streamline admissions inquiry tracking.",
+        desc: "Implemented validated prospective student lead-capture forms and progressive intake workflows to streamline admissions enquiry tracking.",
       },
     ],
   },
