@@ -30,7 +30,7 @@ export default function ProjectsSection() {
           overline="Project Showcase"
           title="Featured"
           highlight="Builds & Case Studies"
-          description="Production enterprise migrations, AI-powered full-stack apps, and applied deep learning & cryptography research."
+          description="Production web platforms, enterprise migrations, AI-powered full-stack apps, and applied deep learning & cryptography research."
           rightElement={
             <div className="flex flex-wrap items-center gap-3">
               <TabSwitcher

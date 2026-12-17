@@ -4,7 +4,7 @@ import React from 'react';
 import { Code2, Cpu, ShieldCheck, Layers, Database, Zap, Award, Briefcase } from 'lucide-react';
 
 const marqueeItems = [
-  { label: 'GTET Full-Time (Jun 2026–Present)', icon: Briefcase },
+  { label: 'Associate Software Engineer at GTET', icon: Briefcase },
   { label: 'Front-End Intern (6 Mos)', icon: Code2 },
   { label: 'React.js', icon: Layers },
   { label: 'Next.js', icon: Layers },

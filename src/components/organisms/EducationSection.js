@@ -123,7 +123,7 @@ export default function EducationSection() {
                     <span>Hackathon &amp; Ideathon</span>
                   </div>
                   <h4 className="text-sm sm:text-base font-display font-bold text-white">
-                    5-Day Data Science Bootcamp &amp; 24-Hours Python Hackathon
+                    5-Day Data Science Bootcamp &amp; 24-Hour Python Hackathon
                   </h4>
                   <p className="text-xs sm:text-sm text-[#D5D0F0] leading-relaxed">
                     Organized by Brainovision. Built functional Python data models under 24-hour sprint conditions.

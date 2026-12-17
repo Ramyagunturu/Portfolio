@@ -58,7 +58,7 @@ export default function SkillsSection() {
                 Building Fast React.js &amp; Next.js Websites
               </h3>
               <p className="text-xs sm:text-sm text-[#DCD7F8] leading-relaxed max-w-xl">
-                I turn older PHP websites into clean, responsive React &amp; Next.js applications with REST API forms, reusable components, and smooth animations.
+                I build responsive React.js &amp; Next.js websites from scratch — as well as modernize existing portals — with REST API enquiry forms, reusable components, and smooth animations.
               </p>
             </div>
           </motion.div>
@@ -79,7 +79,7 @@ export default function SkillsSection() {
             </div>
             <div className="flex flex-wrap gap-2">
               {[
-                'HTML5 & CSS3',
+                'HTML5 & CSS',
                 'Tailwind CSS',
                 'Framer Motion',
                 'REST APIs',

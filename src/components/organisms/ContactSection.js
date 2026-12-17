@@ -26,7 +26,7 @@ export default function ContactSection() {
               <div className="space-y-3 max-w-2xl">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-bold uppercase tracking-wider text-white">
                   <Briefcase className="w-3.5 h-3.5" />
-                  <span>Open to New Opportunities</span>
+                  <span>Get in Touch</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-extrabold tracking-tight leading-tight text-white">
                   Ready to build high-impact web products together?

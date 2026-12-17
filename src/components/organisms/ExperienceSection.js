@@ -18,7 +18,7 @@ export default function ExperienceSection() {
           overline="Work History"
           title="Work &"
           highlight="Internship Experience"
-          description="Full-time Front-End Developer at GTET (June 17, 2026 – Present), preceded by a 6-month Front-End Intern role."
+          description="Associate Software Engineer at GTET (June 17, 2026 – Present), preceded by a 6-month Front-End Intern role."
         />
 
         <div className="max-w-5xl mx-auto space-y-7">

@@ -9,15 +9,15 @@ const faqItems = [
   {
     question: 'What roles and opportunities is Gunturu Ramyasri currently looking for?',
     answer:
-      'I am actively seeking full-time Software Developer and Front-End Developer roles where I can build scalable React.js and Next.js applications, craft responsive interfaces, and contribute across full-stack or data-driven product teams.',
+      'I am currently working as an Associate Software Engineer and welcome opportunities in Software Engineering and Front-End Engineering where I can build scalable React.js and Next.js applications, craft responsive interfaces, and contribute across full-stack or data-driven product teams.',
   },
   {
     question: 'What production experience do you have at GTET?',
     answer:
-      'I have been working full-time as a Front-End Developer at GTET since June 17, 2026 on Narayana Schools and educational group platforms (modernizing legacy PHP portals into React.js SPAs with REST API inquiry forms, building Live Class interfaces, and implementing the Shikshayatan Lead Nurture module), following a 6-month Front-End Intern role (Dec 2025 – June 2026) on the nLearn portal.',
+      'I have been working as an Associate Software Engineer at GTET since June 17, 2026 on Narayana Schools and educational group platforms (modernizing legacy PHP portals into React.js applications with REST API enquiry forms, building Live Class interfaces, and implementing the Shikshayatan Lead Nurture module), following a 6-month Front-End Intern role (Dec 2025 – June 2026) on the nLearn portal.',
   },
   {
-    question: 'What academic & technical projects have you built beyond your internship?',
+    question: 'What academic & technical projects have you built beyond your workplace projects?',
     answer:
       'Beyond enterprise front-end migrations, I built a 1D CNN-based Malicious URL Detection model in Python using Dropout and Batch Normalization, a Blockchain Secure Voting System combining biometric authentication with SHA-256 hashing, and full-stack Next.js web applications.',
   },

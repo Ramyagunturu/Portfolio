@@ -18,18 +18,18 @@ import { personalData } from '@/data/personal';
 const showcaseTabs = [
   {
     id: 'narayana',
-    label: 'Full-Time at GTET',
-    badge: 'Full-Time • June 17, 2026 – Present',
-    title: 'Front-End Developer at GTET',
+    label: 'Associate Software Engineer',
+    badge: 'June 17, 2026 – Present',
+    title: 'Associate Software Engineer at GTET',
     summary:
-      'Working full-time at GTET since June 17, 2026 on Narayana Schools & educational portals — modernizing legacy PHP portals into fast React.js SPAs and building Live Class & Lead Nurture modules.',
+      'Working as an Associate Software Engineer at GTET since June 17, 2026 on Narayana Schools & educational portals — modernizing legacy PHP portals into fast React.js applications and building Live Class & Lead Nurture modules.',
     metrics: [
-      { label: 'Tenure', value: 'Jun 17 – Present' },
+      { label: 'Tenure', value: 'Since Jun 17' },
       { label: 'Portals Shipped', value: '4+ Platforms' },
       { label: 'Integration', value: 'REST APIs' },
     ],
     highlights: [
-      'Narayana Schools & Aarambh REST inquiry forms',
+      'Narayana Schools & Aarambh REST enquiry forms',
       'NSAT Score, Reward & Live Class React UIs',
       'Client-side validation & async feedback',
     ],

@@ -7,13 +7,13 @@ export const personalData = {
   phone: "+91 6304778536",
   location: "Hyderabad, India",
   status: "Associate Software Engineer at GTET",
-  bio: "B.Tech CSE (Data Science) graduate working full-time as a Front-End Developer at GTET since June 17, 2026, following a 6-month Front-End Intern role building responsive React.js and Next.js applications.",
+  bio: "B.Tech CSE (Data Science) graduate working as an Associate Software Engineer at GTET since June 17, 2026, following a 6-month Front-End Intern role focused on building responsive React.js and Next.js applications.",
   roles: [
     "Associate Software Engineer",
     "Data Science Graduate"
   ],
   socials: {
-    github: "https://github.com/ramyagunturu",
+    github: "https://github.com/Ramyagunturu",
     linkedin: "https://linkedin.com/in/ramyasri-gunturu"
   },
   stats: {

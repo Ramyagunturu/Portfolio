@@ -1,9 +1,9 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Gunturu Ramyasri | 	Associate Software Engineer',
+  title: 'Gunturu Ramyasri | Associate Software Engineer',
   description:
-    'Personal portfolio of Gunturu Ramyasri, 	Associate Software Engineer and B.Tech CSE (Data Science) Graduate. Proficient in Python, JavaScript, React.js, and Next.js.',
+    'Personal portfolio of Gunturu Ramyasri, Associate Software Engineer and B.Tech CSE (Data Science) Graduate. Proficient in Python, JavaScript, React.js, and Next.js.',
   keywords: [
     'Gunturu Ramyasri',
     'Software Developer',

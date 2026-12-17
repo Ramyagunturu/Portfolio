@@ -124,57 +124,53 @@ export default function Carousel({
       </div>
 
       {total > 1 && (
-        <div className="mt-8 flex items-center justify-center gap-5">
-          <motion.button
-            type="button"
-            onClick={handlePrev}
-            whileHover={{ scale: 1.08 }}
-            whileTap={{ scale: 0.92 }}
-            className="p-3 rounded-full bg-[#1C0E3E] hover:bg-[#673DE6] border border-[#8C85FF]/30 text-white shadow-lg transition-colors cursor-pointer"
-            aria-label="Previous project"
-          >
-            <ChevronLeft className="w-5 h-5" />
-          </motion.button>
+        <div className="mt-7 flex items-center justify-center">
+          <div className="inline-flex items-center gap-3 px-2.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md shadow-sm">
+            <button
+              type="button"
+              onClick={handlePrev}
+              className="p-2 rounded-full text-[#C8C3E6] hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+              aria-label="Previous project"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
 
-          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#180C36]/90 border border-white/10 backdrop-blur-md">
-            {items.map((_, dotIdx) => (
-              <button
-                key={dotIdx}
-                type="button"
-                onClick={() => {
-                  setDirection(dotIdx > safeIndex ? 1 : -1);
-                  setCurrentIndex(dotIdx);
-                }}
-                aria-label={`Go to project ${dotIdx + 1}`}
-                className="group p-1 cursor-pointer"
-              >
-                <div
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    dotIdx === safeIndex
-                      ? 'w-7 bg-[#8C85FF] shadow-[0_0_12px_rgba(140,133,255,0.7)]'
-                      : 'w-2 bg-white/25 group-hover:bg-white/50'
-                  }`}
-                />
-              </button>
-            ))}
+            <div className="flex items-center gap-1.5 px-1">
+              {items.map((_, dotIdx) => (
+                <button
+                  key={dotIdx}
+                  type="button"
+                  onClick={() => {
+                    setDirection(dotIdx > safeIndex ? 1 : -1);
+                    setCurrentIndex(dotIdx);
+                  }}
+                  aria-label={`Go to project ${dotIdx + 1}`}
+                  className="p-1 cursor-pointer"
+                >
+                  <div
+                    className={`h-1.5 rounded-full transition-all duration-300 ${
+                      dotIdx === safeIndex
+                        ? 'w-5 bg-[#8C85FF]'
+                        : 'w-1.5 bg-white/25 hover:bg-white/50'
+                    }`}
+                  />
+                </button>
+              ))}
+            </div>
+
+            <span className="text-[11px] font-mono tabular-nums text-[#C8C3E6] px-2 border-l border-white/10">
+              {String(safeIndex + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
+            </span>
+
+            <button
+              type="button"
+              onClick={handleNext}
+              className="p-2 rounded-full text-[#C8C3E6] hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+              aria-label="Next project"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
           </div>
-
-          <motion.button
-            type="button"
-            onClick={handleNext}
-            whileHover={{ scale: 1.08 }}
-            whileTap={{ scale: 0.92 }}
-            className="p-3 rounded-full bg-[#1C0E3E] hover:bg-[#673DE6] border border-[#8C85FF]/30 text-white shadow-lg transition-colors cursor-pointer"
-            aria-label="Next project"
-          >
-            <ChevronRight className="w-5 h-5" />
-          </motion.button>
-        </div>
-      )}
-
-      {total > 1 && (
-        <div className="text-center mt-3 text-xs font-semibold text-[#B5AFE0]">
-          Showcase <span className="text-[#8C85FF]">{safeIndex + 1}</span> of {total} • Hover card to pause
         </div>
       )}
     </div>
